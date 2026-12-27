@@ -1,0 +1,66 @@
+{
+  "testata_titolo": "Chi siamo",
+  "testata_testo": "Una famiglia, due generazioni e quarant'anni passati sul sedile accanto al tuo.",
+  "etichetta": "Chi siamo",
+  "titolo": "Una scuola guida che passa di padre in figli.",
+  "paragrafi": [
+    {
+      "testo": "Tutto comincia con Matteo Orlando, un'aula, un'auto con i doppi comandi e un'idea semplice: chi impara a guidare deve sentirsi al sicuro prima ancora di essere sicuro. Da allora intere famiglie di Terrasini e dei paesi vicini hanno preso la patente qui, e oggi capita spesso che accanto a noi si sieda il figlio di un suo allievo."
+    },
+    {
+      "testo": "Eliana e Maurizio sono cresciuti tra quei banchi e quelle guide. Hanno raccolto il testimone, aperto la sede di Capaci e portato la scuola fino ai mezzi pesanti, alla CQC e alle patenti speciali. Il modo di insegnare però è rimasto quello di casa: niente fretta, niente promesse facili, tanta strada fatta insieme."
+    }
+  ],
+  "citazione": "\"Una patente si prende in qualche mese. Il modo di guidare resta per tutta la vita.\"",
+  "foto_storica": "",
+  "didascalia": "",
+  "tappe": [
+    {
+      "anno": "19__",
+      "titolo": "La fondazione",
+      "testo": "Matteo Orlando apre la prima autoscuola a Terrasini."
+    },
+    {
+      "anno": "19__",
+      "titolo": "Un punto di riferimento",
+      "testo": "Intere famiglie del territorio prendono qui la patente, genitori e poi figli."
+    },
+    {
+      "anno": "20__",
+      "titolo": "La seconda generazione",
+      "testo": "Eliana e Maurizio entrano in autoscuola, tra aula, guide e pratiche, e aprono la sede di Capaci."
+    },
+    {
+      "anno": "Oggi",
+      "titolo": "Due sedi, un solo metodo",
+      "testo": "Patenti di ogni categoria, lezioni in aula e guide su strada."
+    }
+  ],
+  "team_titolo": "Le persone dietro il volante",
+  "persone": [
+    {
+      "nome": "Matteo Orlando",
+      "ruolo": "Il fondatore",
+      "testo": "Ha acceso il motore di tutto. Anni passati sul sedile del passeggero gli hanno insegnato che un buon istruttore parla poco, al momento giusto, e che la calma si trasmette più di qualsiasi regola.",
+      "foto": ""
+    },
+    {
+      "nome": "Eliana Orlando",
+      "ruolo": "Guide, teoria e pratiche",
+      "testo": "In aula spiega, in macchina ti siede accanto, allo sportello ti segue nelle pratiche. Con lei hai un solo riferimento dall'iscrizione all'esame. Segue anche i percorsi per le patenti speciali.",
+      "foto": ""
+    },
+    {
+      "nome": "Maurizio Orlando",
+      "ruolo": "Guide, teoria e pratiche",
+      "testo": "Lezioni di teoria, guide e burocrazia: anche per lui la scuola non si divide a compartimenti. Trasforma il codice della strada in situazioni concrete, quelle che ritroverai il giorno dopo al volante.",
+      "foto": ""
+    }
+  ],
+  "unasca": {
+    "etichetta": "Autoscuola associata",
+    "titolo": "Associati UNASCA",
+    "logo": "",
+    "testo": "Facciamo parte di UNASCA, l'Unione Nazionale Autoscuole e Studi di Consulenza Automobilistica: l'associazione di categoria che riunisce migliaia di autoscuole in tutta Italia e lavora per la formazione e la sicurezza stradale. Per te vuol dire un'autoscuola aggiornata e affidabile. Siamo anche nel circuito **UNASCAbile** per la Sicilia, la rete per il conseguimento e il rinnovo delle patenti speciali per persone con disabilità."
+  }
+}
