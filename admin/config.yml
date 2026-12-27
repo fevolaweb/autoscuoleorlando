@@ -6,7 +6,7 @@
 
 backend:
   name: github
-  repo: NOME-UTENTE/NOME-REPOSITORY
+  repo: autoscuoleorlando
   branch: main
   base_url: https://sveltia-cms-auth.TUO-SOTTODOMINIO.workers.dev
 media_folder: img
