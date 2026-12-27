@@ -1,70 +1,44 @@
-ORLANDO AUTOSCUOLE - SITO WEB CON AREA RISERVATA (GitHub Pages)
-================================================================
+ORLANDO AUTOSCUOLE - SITO WEB CON AREA RISERVATA (GitHub Pages + Pages CMS)
+==========================================================================
 
 COSA C'È NELLA CARTELLA
-- index.html          Il sito (5 schede: Home, Chi siamo, Patenti, Le aule, Contatti)
-- content/            Testi, orari, patenti, domande del simulatore (li modifica l'area riservata)
-- img/                Le foto caricate dall'area riservata
-- admin/              L'area riservata (Sveltia CMS): index.html + config.yml
-- .nojekyll           Serve a GitHub Pages: lascialo
+- index.html     Il sito (5 schede: Home, Chi siamo, Patenti, Le aule, Contatti)
+- content/       Tutti i testi, orari, patenti, domande del simulatore
+- img/           Le foto caricate dall'area riservata
+- .pages.yml     Configurazione di Pages CMS (file nascosto)
+- pages.yml      Copia visibile dello stesso file (vedi punto 2)
 - logo*.png, favicon.png, apple-touch-icon.png
 
-COME FUNZIONA
-L'area riservata modifica direttamente i file del repository su GitHub.
-Quando si preme "Save", GitHub Pages ripubblica il sito da solo: le modifiche
-sono online in 1-2 minuti. Ogni modifica resta nella cronologia di GitHub,
-quindi si può sempre tornare indietro.
+1) CARICARE SU GITHUB
+Carica tutto nel repository (come per MiMesia), con le cartelle content e img.
+GitHub Pages dal branch main, cartella root. Dominio Aruba con CNAME + DNS come sempre.
 
-1) CARICARE IL SITO (come fai di solito)
-- Carica tutti i file nel repository, mantenendo le cartelle content, img e admin
-  e il file nascosto .nojekyll.
-- GitHub Pages dal branch main, cartella root (/).
-- Dominio Aruba: come sempre, file CNAME nel repository + record DNS su Aruba.
-  Attiva "Enforce HTTPS" nelle impostazioni Pages.
+2) IL FILE .pages.yml (IMPORTANTE)
+Come .nojekyll, i file che iniziano col punto spesso non si caricano dal browser.
+Se nel repository non vedi ".pages.yml":
+  - apri il file "pages.yml" su GitHub > icona matita (Edit)
+  - in alto, nel nome del file, aggiungi il punto davanti: ".pages.yml"
+  - Commit changes.
+Deve stare nella radice del repository, accanto a index.html.
 
-2) COLLEGARE L'AREA RISERVATA AL REPOSITORY
-Apri admin/config.yml e cambia la riga:
-    repo: NOME-UTENTE/NOME-REPOSITORY      (es. fannyevola/orlando-autoscuole)
-Se il branch non si chiama "main", cambia anche "branch".
+3) ENTRARE NELL'AREA RISERVATA
+- Vai su app.pagescms.org e accedi con GitHub (come per MiMesia).
+- Scegli il repository dell'autoscuola: a sinistra trovi tutte le sezioni:
+  Home, Chi siamo, Patenti, Le aule (foto), Contatti, Sedi e orari,
+  Simulatore: domande. Modifichi e premi "Save": online in 1-2 minuti.
 
-3) ACCESSO
-Ognuno entra con il PROPRIO account GitHub, che deve essere collaboratore del
-repository (GitHub > repository > Settings > Collaborators > Add people).
-Quindi Eliana e Maurizio si creano un account GitHub gratuito e tu li inviti.
+4) FAR ENTRARE ELIANA E MAURIZIO (senza account GitHub)
+In Pages CMS: apri il progetto > Collaborators > Invite collaborator,
+inserisci la loro email. Riceveranno un invito e potranno modificare
+testi e foto, ma non le impostazioni.
 
-Scelta A - Solo tu, subito (senza configurare altro):
-  in admin/config.yml cancella la riga "base_url".
-  Su /admin scegli "Sign In Using Access Token" e incolla un token GitHub
-  (GitHub > Settings > Developer settings > Personal access tokens >
-  Fine-grained: solo questo repository, permesso "Contents: Read and write").
-
-Scelta B - Anche i titolari, con il pulsante "Sign In with GitHub" (consigliata):
-  serve un piccolo servizio gratuito su Cloudflare, da fare una volta sola:
-  a) Cloudflare (account gratuito): vai su github.com/sveltia/sveltia-cms-auth
-     e premi "Deploy to Cloudflare Workers". Otterrai un indirizzo tipo
-     https://sveltia-cms-auth.TUO-SOTTODOMINIO.workers.dev
-  b) GitHub > Settings > Developer settings > OAuth Apps > New OAuth App
-     - Homepage URL: https://www.tuodominio.it
-     - Authorization callback URL: l'indirizzo del Worker + /callback
-     Genera il Client secret e copia Client ID e Client Secret.
-  c) Cloudflare > il Worker > Settings > Variables, aggiungi:
-     GITHUB_CLIENT_ID      = il Client ID
-     GITHUB_CLIENT_SECRET  = il Client Secret (premi "Encrypt")
-     ALLOWED_DOMAINS       = www.tuodominio.it, tuodominio.it
-     Salva e distribuisci.
-  d) In admin/config.yml metti l'indirizzo del Worker nella riga base_url.
-
-COSA SI PUÒ MODIFICARE (tutti i moduli sono in italiano)
-- Home, Chi siamo (con foto storica, persone e foto, UNASCA), Patenti,
-  Le aule (foto), Contatti, Sedi e orari, Simulatore: domande.
-Formattazione:  **parole** = grassetto.  Nel titolo della Home *parole* = giallo.
-I pulsanti del pannello sono in inglese: "Save" = salva, "Add" = aggiungi,
-"Upload" = carica foto. Le foto: meglio JPG sotto i 2 MB.
+FORMATTAZIONE DEI TESTI
+**parole**  = grassetto
+Nel titolo della Home: *parole* = colore giallo
 
 DA COMPLETARE PRIMA DELLA MESSA ONLINE (dall'area riservata)
 - Anni nella linea del tempo (19__ / 20__) e "40+" anni di attività
 - Citazione in Chi siamo (provvisoria)
 - Foto: d'epoca, delle persone, delle aule; logo UNASCA (se autorizzati)
 - Orari di Terrasini (le fonti online non coincidevano)
-- Pagine Privacy e Cookie: i link nel footer sono vuoti. Servono un'informativa
-  privacy e una cookie policy (il sito usa Google Fonts e Google Maps).
+- Pagine Privacy e Cookie: i link nel footer sono vuoti (il sito usa Google Fonts e Google Maps).

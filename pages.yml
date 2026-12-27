@@ -1,0 +1,530 @@
+# Pages CMS - Orlando Autoscuole
+# Configurazione dell'area riservata (app.pagescms.org). Ogni sezione del sito è modificabile.
+
+media:
+- name: foto
+  label: Foto
+  input: img
+  output: /img
+content:
+- name: home
+  label: Home
+  type: file
+  path: content/home.json
+  format: json
+  fields:
+  - name: titolo
+    label: Titolo grande
+    description: La parte tra asterischi diventa gialla, es. `Al volante *da generazioni.*`
+    type: string
+  - name: testo
+    label: Testo sotto il titolo
+    description: Per il grassetto metti le parole tra due asterischi, es. `**parole**`
+    type: text
+  - name: pulsante_principale
+    label: Pulsante giallo
+    type: string
+  - name: pulsante_secondario
+    label: Pulsante bianco
+    type: string
+  - name: numeri
+    label: Numeri in evidenza
+    type: object
+    list: true
+    fields:
+    - name: numero
+      label: Numero
+      type: string
+    - name: testo
+      label: Descrizione
+      type: string
+  - name: simulatore
+    label: 'Simulatore: testi'
+    description: 'Le domande si cambiano in "Simulatore: domande".'
+    type: object
+    fields:
+    - name: etichetta
+      label: Etichetta gialla
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: testo
+      label: Testo
+      type: text
+    - name: fine_titolo
+      label: Titolo alla fine del quiz
+      type: string
+    - name: fine_testo
+      label: Testo alla fine del quiz
+      type: text
+    - name: nota
+      label: Nota in piccolo
+      type: string
+  - name: scopri
+    label: Riquadri "Scopri di più"
+    type: object
+    fields:
+    - name: etichetta
+      label: Etichetta gialla
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: schede
+      label: Riquadri
+      type: object
+      list: true
+      fields:
+      - name: titolo
+        label: Titolo
+        type: string
+      - name: testo
+        label: Testo
+        type: text
+      - name: link
+        label: Testo del collegamento
+        type: string
+      - name: pagina
+        label: Porta alla pagina
+        type: select
+        options:
+          values:
+          - value: chi-siamo
+            label: Chi siamo
+          - value: patenti
+            label: Patenti
+          - value: aule
+            label: Le aule
+          - value: contatti
+            label: Contatti
+- name: chisiamo
+  label: Chi siamo
+  type: file
+  path: content/chisiamo.json
+  format: json
+  fields:
+  - name: testata_titolo
+    label: Titolo della pagina
+    type: string
+  - name: testata_testo
+    label: Sottotitolo della pagina
+    type: text
+  - name: etichetta
+    label: Etichetta gialla
+    type: string
+  - name: titolo
+    label: Titolo della storia
+    type: string
+  - name: paragrafi
+    label: Paragrafi della storia
+    type: object
+    list: true
+    fields:
+    - name: testo
+      label: Testo
+      description: Per il grassetto metti le parole tra due asterischi, es. `**parole**`
+      type: text
+  - name: citazione
+    label: Citazione
+    type: text
+  - name: foto_storica
+    label: Foto storica
+    description: Una foto d'epoca del papà o della prima sede. Se vuota, non compare.
+    type: image
+    options:
+      media: foto
+  - name: didascalia
+    label: Didascalia della foto
+    type: string
+  - name: tappe
+    label: Linea del tempo
+    type: object
+    list: true
+    fields:
+    - name: anno
+      label: Anno
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: testo
+      label: Testo
+      type: text
+  - name: team_titolo
+    label: Titolo della sezione persone
+    type: string
+  - name: persone
+    label: Persone
+    type: object
+    list: true
+    fields:
+    - name: nome
+      label: Nome e cognome
+      type: string
+    - name: ruolo
+      label: Ruolo
+      type: string
+    - name: testo
+      label: Descrizione
+      description: Per il grassetto metti le parole tra due asterischi, es. `**parole**`
+      type: text
+    - name: foto
+      label: Foto
+      description: Meglio verticale o quadrata. Se vuota, compaiono le iniziali.
+      type: image
+      options:
+        media: foto
+  - name: unasca
+    label: Riquadro UNASCA
+    type: object
+    fields:
+    - name: etichetta
+      label: Scritta piccola sul badge
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: testo
+      label: Testo
+      description: Per il grassetto metti le parole tra due asterischi, es. `**parole**`
+      type: text
+    - name: logo
+      label: Logo UNASCA
+      description: 'Facoltativo: solo se avete il permesso di usarlo.'
+      type: image
+      options:
+        media: foto
+- name: patenti
+  label: Patenti
+  type: file
+  path: content/patenti.json
+  format: json
+  fields:
+  - name: testata_titolo
+    label: Titolo della pagina
+    type: string
+  - name: testata_testo
+    label: Sottotitolo della pagina
+    type: text
+  - name: etichetta
+    label: Etichetta gialla
+    type: string
+  - name: titolo
+    label: Titolo
+    type: string
+  - name: testo
+    label: Testo introduttivo
+    description: Per il grassetto metti le parole tra due asterischi, es. `**parole**`
+    type: text
+  - name: rinnovi
+    label: Fascia "Rinnovi"
+    type: text
+  - name: gruppi
+    label: Gruppi di patenti
+    type: object
+    list: true
+    fields:
+    - name: nome
+      label: Nome del gruppo
+      type: string
+    - name: descrizione
+      label: Descrizione
+      description: Per il grassetto metti le parole tra due asterischi, es. `**parole**`
+      type: text
+    - name: voci
+      label: Voci
+      type: object
+      list: true
+      fields:
+      - name: sigla
+        label: Sigla
+        description: Es. B, CQC. Vuoto = voce senza riquadro nero.
+        type: string
+      - name: testo
+        label: Descrizione
+        type: text
+  - name: percorso
+    label: Percorso (le tappe)
+    type: object
+    fields:
+    - name: etichetta
+      label: Etichetta gialla
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: testo
+      label: Testo
+      type: text
+    - name: tappe
+      label: Tappe
+      type: object
+      list: true
+      fields:
+      - name: titolo
+        label: Titolo
+        type: string
+      - name: testo
+        label: Testo
+        type: text
+  - name: servizi
+    label: Servizi
+    type: object
+    fields:
+    - name: etichetta
+      label: Etichetta gialla
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: testo
+      label: Testo
+      description: Per il grassetto metti le parole tra due asterischi, es. `**parole**`
+      type: text
+    - name: schede
+      label: Schede dei servizi
+      type: object
+      list: true
+      fields:
+      - name: nome
+        label: Nome della scheda
+        type: string
+      - name: descrizione
+        label: Descrizione
+        type: text
+      - name: voci
+        label: Voci
+        type: object
+        list: true
+        fields:
+        - name: titolo
+          label: Titolo
+          type: string
+        - name: testo
+          label: Descrizione breve
+          type: string
+  - name: teoria
+    label: Riquadro giallo "Teoria"
+    type: object
+    fields:
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: testo
+      label: Testo
+      type: text
+    - name: pulsante
+      label: Pulsante
+      type: string
+  - name: bonus
+    label: Riquadro "Bonus"
+    type: object
+    fields:
+    - name: evidenza
+      label: Scritta grande gialla
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: testo
+      label: Testo
+      type: text
+    - name: pulsante
+      label: Pulsante
+      type: string
+  - name: faq
+    label: Domande frequenti
+    type: object
+    fields:
+    - name: etichetta
+      label: Etichetta gialla
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: domande
+      label: Domande
+      type: object
+      list: true
+      fields:
+      - name: domanda
+        label: Domanda
+        type: string
+      - name: risposta
+        label: Risposta
+        description: Per il grassetto metti le parole tra due asterischi, es. `**parole**`
+        type: text
+- name: aule
+  label: Le aule (foto)
+  type: file
+  path: content/aule.json
+  format: json
+  fields:
+  - name: testata_titolo
+    label: Titolo della pagina
+    type: string
+  - name: testata_testo
+    label: Sottotitolo della pagina
+    type: text
+  - name: sedi
+    label: Gallerie per sede
+    type: object
+    list: true
+    fields:
+    - name: sede
+      label: Nome della sede
+      description: Uguale al nome in "Sedi e orari".
+      type: string
+    - name: foto
+      label: Foto
+      type: object
+      list: true
+      fields:
+      - name: immagine
+        label: Foto
+        type: image
+        options:
+          media: foto
+      - name: titolo
+        label: Didascalia
+        type: string
+- name: contatti
+  label: Contatti
+  type: file
+  path: content/contatti.json
+  format: json
+  fields:
+  - name: testata_titolo
+    label: Titolo della pagina
+    type: string
+  - name: testata_testo
+    label: Sottotitolo della pagina
+    type: text
+  - name: etichetta
+    label: Etichetta gialla
+    type: string
+  - name: titolo
+    label: Titolo della sezione sedi
+    type: string
+  - name: testo
+    label: Testo della sezione sedi
+    type: text
+  - name: visita
+    label: Sezione "Passa a trovarci"
+    type: object
+    fields:
+    - name: etichetta
+      label: Etichetta gialla
+      type: string
+    - name: titolo
+      label: Titolo
+      type: string
+    - name: testo
+      label: Testo
+      type: text
+    - name: nota
+      label: Nota in piccolo
+      type: text
+- name: sedi
+  label: Sedi e orari
+  type: file
+  path: content/sedi.json
+  format: json
+  fields:
+  - name: sedi
+    label: Sedi
+    type: object
+    list: true
+    fields:
+    - name: nome
+      label: Nome della sede
+      type: string
+    - name: sottotitolo
+      label: Sottotitolo
+      description: Es. Sede storica
+      type: string
+    - name: indirizzo
+      label: Via e numero civico
+      type: string
+    - name: cap
+      label: CAP e città
+      description: Es. 90049 Terrasini (PA)
+      type: string
+    - name: telefono
+      label: Telefono
+      type: string
+    - name: link_mappa
+      label: Link Google Maps
+      description: Facoltativo. Se vuoto, il sito lo crea dall'indirizzo.
+      type: string
+    - name: orari
+      label: Orari di apertura
+      type: object
+      fields:
+      - name: lunedi
+        label: Lunedì
+        description: Es. 09:30-12:30, 15:00-20:00. Lascia vuoto se la sede è chiusa.
+        type: string
+      - name: martedi
+        label: Martedì
+        description: Es. 09:30-12:30, 15:00-20:00. Lascia vuoto se la sede è chiusa.
+        type: string
+      - name: mercoledi
+        label: Mercoledì
+        description: Es. 09:30-12:30, 15:00-20:00. Lascia vuoto se la sede è chiusa.
+        type: string
+      - name: giovedi
+        label: Giovedì
+        description: Es. 09:30-12:30, 15:00-20:00. Lascia vuoto se la sede è chiusa.
+        type: string
+      - name: venerdi
+        label: Venerdì
+        description: Es. 09:30-12:30, 15:00-20:00. Lascia vuoto se la sede è chiusa.
+        type: string
+      - name: sabato
+        label: Sabato
+        description: Es. 09:30-12:30, 15:00-20:00. Lascia vuoto se la sede è chiusa.
+        type: string
+      - name: domenica
+        label: Domenica
+        description: Es. 09:30-12:30, 15:00-20:00. Lascia vuoto se la sede è chiusa.
+        type: string
+    - name: ragione_sociale
+      label: Ragione sociale
+      type: string
+    - name: dati_legali
+      label: P.IVA e altri dati legali
+      type: string
+    - name: email
+      label: Email
+      type: string
+    - name: pec
+      label: PEC
+      type: string
+  - name: motto_footer
+    label: Frase nel footer
+    type: string
+- name: simulatore
+  label: 'Simulatore: domande'
+  type: file
+  path: content/simulatore.json
+  format: json
+  fields:
+  - name: domande
+    label: Domande
+    type: object
+    list: true
+    fields:
+    - name: domanda
+      label: Domanda
+      description: Copia il testo esatto della banca dati ministeriale.
+      type: text
+    - name: vero
+      label: La risposta giusta è VERO
+      description: Togli la spunta se la risposta giusta è FALSO.
+      type: boolean
+      default: false
+    - name: spiegazione
+      label: Spiegazione mostrata dopo la risposta
+      type: text
