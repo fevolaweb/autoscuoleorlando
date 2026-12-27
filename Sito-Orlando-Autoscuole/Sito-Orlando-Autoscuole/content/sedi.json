@@ -1,0 +1,47 @@
+{
+  "sedi": [
+    {
+      "nome": "Terrasini",
+      "sottotitolo": "Sede storica",
+      "indirizzo": "Via Vittorio Emanuele Orlando, 294",
+      "cap": "90049 Terrasini (PA)",
+      "telefono": "091 868 2861",
+      "link_mappa": "https://maps.google.com/maps?cid=1272095452439736340",
+      "ragione_sociale": "Autoscuole Orlando di Orlando Eliana e C. S.a.s.",
+      "dati_legali": "P.IVA 07048550821 · REA PA-433565",
+      "email": "autoscuolaorlando@gmail.com",
+      "pec": "autoscuoleorlandosas@pec.it",
+      "orari": {
+        "lunedi": "09:30-12:30, 15:00-20:00",
+        "martedi": "09:30-12:30, 15:00-20:00",
+        "mercoledi": "09:30-12:30, 15:00-20:00",
+        "giovedi": "09:30-12:30, 15:00-20:00",
+        "venerdi": "09:30-12:30, 15:00-20:00",
+        "sabato": "09:30-12:30",
+        "domenica": ""
+      }
+    },
+    {
+      "nome": "Capaci",
+      "sottotitolo": "Via Kennedy",
+      "indirizzo": "Via John Fitzgerald Kennedy, 98",
+      "cap": "90040 Capaci (PA)",
+      "telefono": "328 444 8904",
+      "link_mappa": "https://maps.google.com/maps?cid=7102104671691944845",
+      "ragione_sociale": "Autoscuola Orlando di Orlando Eliana",
+      "dati_legali": "P.IVA 06513200821 · C.F. RLNLNE79M71B780W",
+      "email": "",
+      "pec": "",
+      "orari": {
+        "lunedi": "10:00-12:00, 16:00-19:30",
+        "martedi": "10:00-12:00, 16:00-19:30",
+        "mercoledi": "10:00-12:00, 16:00-19:30",
+        "giovedi": "10:00-12:00, 16:00-19:30",
+        "venerdi": "10:00-12:00, 16:00-19:30",
+        "sabato": "",
+        "domenica": ""
+      }
+    }
+  ],
+  "motto_footer": "Una famiglia di istruttori, da generazioni."
+}

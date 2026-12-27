@@ -1,0 +1,319 @@
+{
+  "testata_titolo": "Patenti e corsi",
+  "testata_testo": "Ogni categoria, dal motorino al pullman, con i corsi professionali e tutte le pratiche della patente.",
+  "etichetta": "Patenti e abilitazioni",
+  "titolo": "Dal motorino al pullman.",
+  "testo": "Che tu abbia quattordici anni e sogni il primo scooter, o voglia fare della guida il tuo lavoro, c'è un percorso pensato per te. Rilasciamo ogni categoria e ci occupiamo del **rinnovo di tutte le patenti e abilitazioni**, CQC e ADR comprese.",
+  "rinnovi": "Ogni patente e abilitazione di questa pagina si rinnova da noi, con il medico in sede.",
+  "gruppi": [
+    {
+      "nome": "Moto e ciclomotori",
+      "descrizione": "La libertà su due ruote, un passo alla volta: si parte dallo scooter e si arriva alle moto senza limiti.",
+      "voci": [
+        {
+          "sigla": "AM",
+          "testo": "Scooter e microcar, dai 14 anni"
+        },
+        {
+          "sigla": "A1",
+          "testo": "Moto leggere fino a 125 cc, dai 16 anni"
+        },
+        {
+          "sigla": "A2",
+          "testo": "Moto fino a 35 kW, dai 18 anni"
+        },
+        {
+          "sigla": "A",
+          "testo": "Qualsiasi moto, senza limiti di potenza"
+        }
+      ]
+    },
+    {
+      "nome": "Auto e rimorchi",
+      "descrizione": "La patente che cambia la vita, più quelle per agganciare un carrello, una roulotte o un rimorchio da lavoro.",
+      "voci": [
+        {
+          "sigla": "B1",
+          "testo": "Quadricicli, dai 16 anni"
+        },
+        {
+          "sigla": "B",
+          "testo": "L'automobile, dai 18 anni"
+        },
+        {
+          "sigla": "B96",
+          "testo": "Auto con rimorchio fino a 4.250 kg in totale"
+        },
+        {
+          "sigla": "BE",
+          "testo": "Auto con rimorchio pesante"
+        }
+      ]
+    },
+    {
+      "nome": "Mezzi pesanti",
+      "descrizione": "Per chi porta le merci lungo le strade d'Italia, dal grande furgone all'autoarticolato.",
+      "voci": [
+        {
+          "sigla": "C1",
+          "testo": "Autocarri medi"
+        },
+        {
+          "sigla": "C1E",
+          "testo": "Autocarri medi con rimorchio"
+        },
+        {
+          "sigla": "C",
+          "testo": "Autocarri pesanti"
+        },
+        {
+          "sigla": "CE",
+          "testo": "Autoarticolati e autotreni"
+        }
+      ]
+    },
+    {
+      "nome": "Autobus",
+      "descrizione": "Per chi trasporta persone, dal pulmino della scuola al pullman turistico.",
+      "voci": [
+        {
+          "sigla": "D1",
+          "testo": "Minibus"
+        },
+        {
+          "sigla": "D1E",
+          "testo": "Minibus con rimorchio"
+        },
+        {
+          "sigla": "D",
+          "testo": "Autobus"
+        },
+        {
+          "sigla": "DE",
+          "testo": "Autobus con rimorchio"
+        }
+      ]
+    },
+    {
+      "nome": "Professionali",
+      "descrizione": "I titoli che trasformano una patente in un mestiere. Corsi completi in sede, per conseguirli e per rinnovarli.",
+      "voci": [
+        {
+          "sigla": "CQC",
+          "testo": "Persone: per guidare autobus per lavoro"
+        },
+        {
+          "sigla": "CQC",
+          "testo": "Merci: per guidare camion per lavoro"
+        },
+        {
+          "sigla": "ADR",
+          "testo": "CFP per il trasporto di merci pericolose"
+        },
+        {
+          "sigla": "KB",
+          "testo": "Certificato per taxi e noleggio con conducente"
+        }
+      ]
+    },
+    {
+      "nome": "Macchine agricole e operatrici",
+      "descrizione": "Abilitazioni all'uso di trattori e mezzi da cantiere, per chi lavora nei campi o nei cantieri.",
+      "voci": [
+        {
+          "sigla": "",
+          "testo": "Trattori e macchine agricole"
+        },
+        {
+          "sigla": "",
+          "testo": "Macchine operatrici da cantiere"
+        }
+      ]
+    },
+    {
+      "nome": "Patenti speciali",
+      "descrizione": "Per persone con disabilità. Siamo nel circuito UNASCAbile per la Sicilia, la rete dedicata al conseguimento e al rinnovo delle patenti speciali.",
+      "voci": [
+        {
+          "sigla": "",
+          "testo": "Patente B speciale"
+        },
+        {
+          "sigla": "",
+          "testo": "Patente A speciale"
+        },
+        {
+          "sigla": "",
+          "testo": "Categorie superiori, in base ai mezzi attrezzati in sede o tramite le convenzioni della rete"
+        },
+        {
+          "sigla": "",
+          "testo": "Pratica per la Commissione medica locale"
+        },
+        {
+          "sigla": "",
+          "testo": "Teoria e guide su misura"
+        },
+        {
+          "sigla": "",
+          "testo": "Rinnovo delle patenti speciali"
+        }
+      ]
+    }
+  ],
+  "percorso": {
+    "etichetta": "Il percorso",
+    "titolo": "Dalla prima lezione alla patente in tasca.",
+    "testo": "Cinque tappe e nessuna sorpresa: a ogni passo sai dove sei arrivato e cosa ti manca.",
+    "tappe": [
+      {
+        "titolo": "Iscrizione",
+        "testo": "Due chiacchiere, i documenti e si parte. La burocrazia la sbrighiamo noi."
+      },
+      {
+        "titolo": "Teoria",
+        "testo": "In aula, dal vivo, con insegnanti che preferiscono un esempio a mille definizioni."
+      },
+      {
+        "titolo": "Esame di teoria",
+        "testo": "Ti prenotiamo l'esame quando i quiz ti riescono a occhi chiusi, non prima."
+      },
+      {
+        "titolo": "Guide",
+        "testo": "Prima il parcheggio vuoto, poi il traffico vero: centro, statale, notte e autostrada."
+      },
+      {
+        "titolo": "Esame di guida",
+        "testo": "Quel giorno ci siamo anche noi. Poi il volante è tutto tuo."
+      }
+    ]
+  },
+  "servizi": {
+    "etichetta": "Servizi",
+    "titolo": "Tutto per la tua patente, in un solo posto.",
+    "testo": "Una patente non si prende soltanto: si rinnova, si smarrisce, a volte perde qualche punto per strada. Per ogni imprevisto c'è uno sportello che conosci già, con il medico in sede e niente code.",
+    "schede": [
+      {
+        "nome": "Pratiche patente",
+        "descrizione": "Le seccature della burocrazia, risolte da chi le sbriga ogni giorno.",
+        "voci": [
+          {
+            "titolo": "Rinnovo patente",
+            "testo": "Di ogni categoria, con il medico in sede"
+          },
+          {
+            "titolo": "Duplicato",
+            "testo": "Per smarrimento, furto o deterioramento"
+          },
+          {
+            "titolo": "Conversione patenti estere",
+            "testo": "Per chi ha una patente di un altro Paese"
+          },
+          {
+            "titolo": "Conversione patenti militari",
+            "testo": "Per passare alla patente civile"
+          },
+          {
+            "titolo": "Recupero punti",
+            "testo": "Corsi per riavere i punti persi"
+          },
+          {
+            "titolo": "Patenti speciali",
+            "testo": "Per persone con disabilità, dalla visita medica all'esame"
+          },
+          {
+            "titolo": "Bonus patenti e CQC",
+            "testo": "Gestiamo noi la domanda"
+          }
+        ]
+      },
+      {
+        "nome": "Corsi professionali",
+        "descrizione": "Per chi guida per lavoro o sale su un trattore o un escavatore. Corsi completi in sede, con insegnanti del mestiere.",
+        "voci": [
+          {
+            "titolo": "CQC persone",
+            "testo": "Conseguimento e rinnovo"
+          },
+          {
+            "titolo": "CQC merci",
+            "testo": "Conseguimento e rinnovo"
+          },
+          {
+            "titolo": "CFP ADR",
+            "testo": "Merci pericolose: conseguimento e rinnovo"
+          },
+          {
+            "titolo": "Certificato KB",
+            "testo": "Per taxi e noleggio con conducente"
+          },
+          {
+            "titolo": "Abilitazione macchine agricole",
+            "testo": "Trattori e mezzi agricoli"
+          },
+          {
+            "titolo": "Abilitazione macchine operatrici",
+            "testo": "Mezzi da cantiere"
+          },
+          {
+            "titolo": "Rinnovo di tutte le patenti",
+            "testo": "Dalla AM alla DE, con il medico in sede"
+          }
+        ]
+      }
+    ]
+  },
+  "teoria": {
+    "titolo": "La teoria si fa in aula, insieme",
+    "testo": "Un insegnante davanti, i compagni accanto e le domande nel momento in cui nascono. Tra una lezione e l'altra ti alleni con i quiz ministeriali, anche dal telefono, e in sede fai le simulazioni d'esame.",
+    "pulsante": "Prova il simulatore"
+  },
+  "bonus": {
+    "evidenza": "18–35 anni",
+    "titolo": "Bonus patenti e CQC",
+    "testo": "Hai tra i 18 e i 35 anni e vuoi guidare camion o autobus? Il bonus ministeriale può coprire parte delle spese per le patenti superiori e la CQC. Verifichiamo i requisiti e seguiamo noi tutta la domanda, quando il bando è aperto.",
+    "pulsante": "Chiedi se ne hai diritto"
+  },
+  "faq": {
+    "etichetta": "Domande frequenti",
+    "titolo": "Prima di iscriverti.",
+    "domande": [
+      {
+        "domanda": "Che documenti servono per iscriversi?",
+        "risposta": "Di solito un documento d'identità, il codice fiscale, le fototessere e il certificato medico per la patente. All'iscrizione ti diamo l'elenco preciso per la patente che vuoi prendere."
+      },
+      {
+        "domanda": "Dove si seguono le lezioni di teoria?",
+        "risposta": "In aula, nelle nostre sedi di Terrasini e Capaci. Tra una lezione e l'altra puoi allenarti con i quiz ministeriali anche dal telefono, e in sede facciamo insieme le simulazioni d'esame."
+      },
+      {
+        "domanda": "Quanto tempo ci vuole?",
+        "risposta": "Dipende da quanto studi e da quanto spesso fai le guide. Al primo incontro ti diamo una stima realistica in base ai tuoi impegni."
+      },
+      {
+        "domanda": "Quanto costa?",
+        "risposta": "Il prezzo cambia in base alla patente e al numero di guide. Passa in sede e ti facciamo un preventivo chiaro, senza sorprese."
+      },
+      {
+        "domanda": "Per rinnovare la patente devo andare da un medico?",
+        "risposta": "No: il medico è in sede. Fai la visita da noi e ci occupiamo di tutta la pratica."
+      },
+      {
+        "domanda": "Chi può avere il bonus patenti?",
+        "risposta": "Il bonus ministeriale è pensato per i giovani tra i 18 e i 35 anni che vogliono prendere una patente superiore o la CQC. Ti diciamo se ne hai diritto e gestiamo noi la domanda, quando il bando è aperto."
+      },
+      {
+        "domanda": "Fate anche le patenti speciali per persone con disabilità?",
+        "risposta": "Sì. Facciamo parte di UNASCAbile, la rete UNASCA dedicata alle patenti speciali, per la Sicilia. Seguiamo soprattutto la patente B speciale, ma anche la A speciale e le categorie superiori, in base ai mezzi attrezzati disponibili in sede o tramite le convenzioni della rete. Ti accompagniamo sia nel conseguimento sia nel rinnovo."
+      },
+      {
+        "domanda": "Guido per lavoro: fate anche CQC e ADR?",
+        "risposta": "Sì: organizziamo in sede i corsi completi per conseguire e rinnovare la CQC e il CFP ADR."
+      },
+      {
+        "domanda": "Devo prendere appuntamento?",
+        "risposta": "Per iscrizioni e consulenze è consigliato, così ti dedichiamo tutto il tempo che serve."
+      }
+    ]
+  }
+}

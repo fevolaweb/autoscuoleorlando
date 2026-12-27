@@ -1,0 +1,94 @@
+{
+  "domande": [
+    {
+      "domanda": "Il limite di velocità sulle autostrade per coloro che hanno conseguito la patente da meno di 3 anni è di 100 km/h",
+      "vero": true,
+      "spiegazione": "Per i neopatentati il limite in autostrada scende da 130 a 100 km/h."
+    },
+    {
+      "domanda": "Il limite di velocità sulle autostrade per coloro che hanno conseguito la patente da meno di tre anni è di 110 km/h",
+      "vero": false,
+      "spiegazione": "Per i neopatentati il limite in autostrada è 100 km/h."
+    },
+    {
+      "domanda": "Il limite di velocità sulle strade extraurbane principali per coloro che hanno conseguito la patente da meno di 3 anni è di 90 km/h",
+      "vero": true,
+      "spiegazione": "Nei primi tre anni, sulle extraurbane principali, si va al massimo a 90 km/h."
+    },
+    {
+      "domanda": "Il limite di velocità sulle strade extraurbane principali per coloro che hanno conseguito la patente da meno di 3 anni è di 110 km/h",
+      "vero": false,
+      "spiegazione": "Per i neopatentati il limite sulle extraurbane principali è 90 km/h."
+    },
+    {
+      "domanda": "Il limite massimo di velocità per un'autovettura sulle strade extraurbane principali è ordinariamente di 110 km/h",
+      "vero": true,
+      "spiegazione": "Salvo diversa segnalazione, sulle extraurbane principali il limite è 110 km/h."
+    },
+    {
+      "domanda": "Salvo diversa segnalazione, il limite massimo di velocità sulle strade extraurbane principali è di 100 km/h",
+      "vero": false,
+      "spiegazione": "Il limite ordinario sulle extraurbane principali è 110 km/h."
+    },
+    {
+      "domanda": "Il limite massimo di velocità su strade extraurbane secondarie è di 100 km/h per le autovetture",
+      "vero": false,
+      "spiegazione": "Sulle extraurbane secondarie il limite per le auto è 90 km/h."
+    },
+    {
+      "domanda": "Il limite massimo di velocità per qualsiasi veicolo nei centri abitati è di 60 km/h",
+      "vero": false,
+      "spiegazione": "Nei centri abitati il limite generale è 50 km/h, salvo diversa segnalazione."
+    },
+    {
+      "domanda": "Nelle autostrade, il limite massimo di velocità è di 150 km/h nelle ore diurne e di 130 km/h in quelle notturne",
+      "vero": false,
+      "spiegazione": "Non esistono limiti diversi tra giorno e notte: il limite ordinario in autostrada è 130 km/h."
+    },
+    {
+      "domanda": "Salvo diversa segnalazione, il limite massimo di velocità consentito sulle autostrade è di 110 km/h in caso di pioggia",
+      "vero": true,
+      "spiegazione": "Con pioggia o neve il limite in autostrada scende da 130 a 110 km/h."
+    },
+    {
+      "domanda": "Il limite massimo di velocità per un'autovettura in caso di precipitazioni atmosferiche su strade extraurbane principali è di 90 km/h",
+      "vero": true,
+      "spiegazione": "Con precipitazioni il limite sulle extraurbane principali scende da 110 a 90 km/h."
+    },
+    {
+      "domanda": "Sulle autostrade e sulle strade extraurbane principali, in caso di nebbia fitta, con visibilità inferiore a 100 m, possono essere imposti limiti massimi temporanei di velocità, non superiori a 50 km/h",
+      "vero": true,
+      "spiegazione": "Con visibilità sotto i 100 metri possono essere imposti limiti temporanei fino a 50 km/h."
+    },
+    {
+      "domanda": "Il conducente deve regolare la velocità in relazione alle condizioni della strada",
+      "vero": true,
+      "spiegazione": "La velocità va sempre adattata a strada, traffico, meteo e visibilità."
+    },
+    {
+      "domanda": "La velocità deve essere particolarmente moderata nei tratti di strada in cui manca la visibilità (curve, dossi)",
+      "vero": true,
+      "spiegazione": "Dove non vedi lontano devi poterti fermare in tempo."
+    },
+    {
+      "domanda": "È obbligatorio regolare la velocità nei tratti di strada fiancheggiati da edifici",
+      "vero": true,
+      "spiegazione": "Vicino agli edifici possono sbucare pedoni o veicoli all'improvviso."
+    },
+    {
+      "domanda": "Viaggiare ad alta velocità incide sul consumo di carburante e sull'inquinamento ambientale",
+      "vero": true,
+      "spiegazione": "Più si va veloci, più aumentano consumi ed emissioni."
+    },
+    {
+      "domanda": "Le curve possono essere percorse con il pedale della frizione abbassato",
+      "vero": false,
+      "spiegazione": "In curva la frizione va lasciata: l'auto deve restare in presa per essere controllabile."
+    },
+    {
+      "domanda": "Il limite massimo di velocità per una macchina agricola gommata è di 40 km/h",
+      "vero": true,
+      "spiegazione": "Le macchine agricole su gomma non possono superare i 40 km/h."
+    }
+  ]
+}
